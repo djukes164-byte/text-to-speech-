@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "voicebridge",
+  "version": "${version}",
+  "name": "VoiceBridge Client",
+  "description": "Forwards chat messages from explicitly configured players to a local Discord/TTS bridge.",
+  "authors": ["VoiceBridge"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.voicebridge.client.VoiceBridgeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
