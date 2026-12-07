@@ -19,7 +19,7 @@ public final class VoiceBridgeClient implements ClientModInitializer {
                 return;
             }
 
-            String username = sender.getName();
+            String username = sender.name();
             if (!BridgeConfig.isAllowed(username)) {
                 return;
             }
@@ -30,7 +30,7 @@ public final class VoiceBridgeClient implements ClientModInitializer {
                 return;
             }
 
-            ChatForwarder.forward(username, sender.getId().toString(), text);
+            ChatForwarder.forward(username, sender.id().toString(), text);
         });
 
         LOGGER.info("VoiceBridge client initialised. Approved players: {}", BridgeConfig.CONFIG.players.size());
