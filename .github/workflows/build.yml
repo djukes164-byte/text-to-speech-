@@ -22,10 +22,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build Fabric mod
-        run: gradle build
+        run: gradle -p "VoiceBridge-Fabric-Client-Source" build
 
       - name: Upload Minecraft JAR
         uses: actions/upload-artifact@v4
         with:
           name: VoiceBridge-Minecraft-Mod
-          path: build/libs/voicebridge-client-1.0.0.jar
+          path: VoiceBridge-Fabric-Client-Source/build/libs/voicebridge-client-1.0.0.jar
